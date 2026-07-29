@@ -1,16 +1,32 @@
-## Hi there 👋
+ Hi there, I'm Roger! 👋
 
-<!--
-**Roger59web/Roger59web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Software and Systems Engineering Student** 
 
-Here are some ideas to get you started:
+> *Passionate about building full-stack web and mobile applications with a focus on responsive design and great user experience.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+* 🎓 I'm a **Software and Systems Engineering Student**.
+* 🚀 Currently building full-stack web and mobile applications using **React, Vite, Python (Django), and PostgreSQL**.
+* 📱 Focused on developing responsive, clean, and mobile-first user interfaces.
+* 📌 Currently working on a comprehensive reservation platform.
+* ⚡ Fun fact: I love turning ideas into functional digital products.
+## Tech Stack
+
+**Frontend:**
+`React` `Vite` `Tailwind CSS` `JavaScript` `HTML` `CSS`
+
+**Backend & Databases:**
+`Python` `Java` `SpringBoot` `Django` `PostgreSQL` `MySQL`
+
+**Tools & Workflow:**
+`Git` `GitHub` `VS Code` `intelliJ IDEA`
+## 📫 Connect with Me
+
+- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com)
+- **Portfolio / Website:** [Your Website](https://yourwebsite.com)
+- **Email:** `rogerantony59@gmail.com`
+
+## GitHub Stats
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Roger59web&theme=darcula&hide_border=FALSO&short_numbers=FALSO)](https://git.io/streak-stats)
